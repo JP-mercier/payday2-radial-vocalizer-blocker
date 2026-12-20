@@ -1,0 +1,14 @@
+{
+	"name" : "Radial Vocalizer Blocker",
+	"description" : "Mutes the alarms, Bain lines, cop/civilian/goat sounds and music that other players spam with the Radial Menu Vocalizer mod. Their normal heister callouts still play. Local only: nothing is sent, only what you hear changes.",
+	"author" : "jpmercier",
+	"version" : "1.0.0",
+	"blt_version" : 2,
+	"color" : "0.8 0.2 0.2",
+	"hooks" : [
+		{
+			"hook_id" : "lib/network/handlers/unitnetworkhandler",
+			"script_path" : "lua/network_hooks.lua"
+		}
+	]
+}
